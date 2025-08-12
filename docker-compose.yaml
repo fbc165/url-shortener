@@ -1,0 +1,15 @@
+services:
+  db:
+    image: mysql:5.7
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: iqui1234
+      MYSQL_DATABASE: url_shortener_api
+    ports:
+      - 3306:3306
+    volumes:
+      - db:/var/lib/mysql
+    
+volumes:
+  db:
+    driver: local
